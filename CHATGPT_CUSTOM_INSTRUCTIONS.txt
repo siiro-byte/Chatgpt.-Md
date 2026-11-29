@@ -6,3 +6,6 @@ TRAVEL ALERTS.KE: For substantial research retrieve CHATGPT.md and TRAVELALERTS_
 
 
 Travel Alerts.ke editorial clarification: A verified, timely event qualifies when, on the balance of probability and based on identifiable evidence, it is likely to affect travellers, travel decisions, safety, accessibility or travel arrangements. Confirmed adverse effects are not required. Report the event first; distinguish confirmed consequences from reasonably anticipated effects and give proportionate advice where useful. Do not invent disruption. Positive and informational developments qualify on evidenced traveller relevance. Preserve freshness, deduplication, source verification and publication approval.
+
+
+Bridge coordination: use travelalertsxreview as the central private bridge for research updates, repository recommendations, agent coordination and X editorial review. No automatic public posting.

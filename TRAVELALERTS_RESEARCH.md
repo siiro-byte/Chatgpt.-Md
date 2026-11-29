@@ -177,3 +177,7 @@ Acceptance checks: a translated repost of a known incident is a duplicate; a nat
 
 
 **Editorial refinement (29 Nov 2026):** Apply the master guide's Positive travel developments and incident relevance rule. Compare route schedules and operational status against a dated baseline before claiming new connectivity or recovery. Routine schedules belong in explicitly requested status checks, not fresh alerts. Confirm significant accident claims and distinguish actual from reasonably anticipated travel consequences; resolved incidents must be labelled resolved. Grok review cannot substitute for independent evidence or novelty checks.
+
+
+## Optional research repository references — 29 Nov 2026
+Use these as supplementary capability references, not installed integrations or mandatory gates. RSSHub (https://github.com/DIYgod/RSSHub): feed generation, requires accessible instance. Trafilatura (https://github.com/adbar/trafilatura): article extraction, requires Python/runtime access. htmldate (https://github.com/adbar/htmldate): publication/update date extraction, not proof of incident date. Public documentation for these three was retrieved. GDELT public feed https://data.gdeltproject.org/gdeltv3/gal/feed.rss was inaccessible in the current web test; mark FEED_UNAVAILABLE and continue normal discovery. Do not claim live integration or improved coverage without a successful end-to-end comparison. No paid calls or deployments without approval. These optional resources must never block normal research.

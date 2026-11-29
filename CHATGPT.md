@@ -540,3 +540,7 @@ Preserve original URL, publisher, language, original event and publication/updat
 
 
 **Specialist multilingual discovery:** Apply [TRAVELALERTS_MULTILINGUAL.md](TRAVELALERTS_MULTILINGUAL.md) for local-first discovery, fallback methods and language coverage auditing. English-language confirmation is not mandatory when existing authoritative evidence and corroboration requirements are satisfied in other languages. This specialist procedure supplements existing rules without weakening verification or publishing controls.
+
+
+## Positive travel developments and incident relevance — 29 Nov 2026
+Positive travel news is eligible on equal evidence standards: new routes, restored services, reopened borders, implemented visa changes and material tourism developments. Routine schedules or normal operations alone do not establish novelty; require a verified material change or clearly requested operational status check, labelled separately from fresh news. For resolved incidents, state recovery and avoid implying ongoing disruption. Prioritise road incidents by actual traveller impact, not casualty figures alone; hold consequential unsupported claims pending corroboration. Grok editorial feedback is advisory, never factual verification or publishing approval.

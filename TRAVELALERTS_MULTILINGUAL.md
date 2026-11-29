@@ -29,3 +29,6 @@ Record region, domain, language, query, discovery method, source, access status,
 - Inaccessible outlet does not block unrelated regions; unresolved critical claim remains held.
 - Translated duplicate is rejected; ambiguous reopening is held.
 - Record actual original-source retrieval and coverage gaps. A saved procedure is not proof of search performance.
+
+
+**Editorial refinement (29 Nov 2026):** Apply the master guide's Positive travel developments and incident relevance rule. Compare route schedules and operational status against a dated baseline before claiming new connectivity or recovery. Routine schedules belong in explicitly requested status checks, not fresh alerts. Confirm significant accident claims and actual travel consequences; resolved incidents must be labelled resolved. Grok review cannot substitute for independent evidence or novelty checks.

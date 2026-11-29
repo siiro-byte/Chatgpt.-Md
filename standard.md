@@ -1,0 +1,1 @@
+Travel Alerts.ke X quality standard: verified and dated facts for news; strong informative headline; explain what changed, who is affected, and what to do; concise natural X wording, no sensationalism or generic filler; sources traceable; never invent facts; no publication without owner approving exact text/account. Test material must be labeled TEST.

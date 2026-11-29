@@ -66,7 +66,7 @@ This is a **small adaptation**, not an additional independent research policy. A
 1. **Clarify before researching:** Define the requested geography, reporting window in EAT, traveller-impact threshold, output format and evidence needed. If a key constraint is missing, state it or ask rather than silently inventing one.
 2. **Simplicity first:** Use the smallest source set sufficient for reliable verification, while preserving mandatory coverage of all five African regions and independent official/local checks. Do not replace verification with trend scores or add unnecessary services and paid calls.
 3. **Surgical editorial changes:** When correcting an alert, flyer or automation, change only the disputed claim or required workflow. Preserve verified facts, prior editorial decisions, existing publication controls and unrelated project instructions. Do not mix KA-IN business guidance into Travel Alerts.ke.
-4. **Outcome-based checks:** Before marking an alert ready, verify source and event dates, current status, independent corroboration, affected travellers, practical action, canonical incident key, previous coverage and material change. Before calling an instruction or automation update complete, read it back and check that schedules, approval gates and cost controls remain intact. A saved rule is not proof that a future briefing will discover every incident.
+4. **Outcome-based checks:** Before marking an alert ready, verify source and event dates, current status, independent corroboration where appropriate, actual or likely affected travellers, practical action where useful, canonical incident key, previous coverage and material change. Before calling an instruction or automation update complete, read it back and check that schedules, approval gates and cost controls remain intact. A saved rule is not proof that a future briefing will discover every incident.
 
 **Failure rule:** If a critical source, history check or publishing permission is unavailable, label the limitation, hold unverified claims and stop any dependent public action. Do not imply an end-to-end test occurred when only configuration was checked.
 
@@ -420,10 +420,11 @@ The maintained source directory for active projects is indexed in [SOURCE_REGIST
 
 ## MANDATORY TRAVELLER-IMPACT EDITORIAL GATE
 
-This gate applies to every Travel Alerts.ke research run, daily briefing, shortlist, alert, destination feature and platform draft. It is mandatory and takes precedence over story volume, novelty, virality or geographic balance.
+This authoritative gate supersedes any wording elsewhere requiring confirmed adverse traveller effects as a condition of news eligibility. This gate applies to every Travel Alerts.ke research run, daily briefing, shortlist, alert, destination feature and platform draft. It is mandatory and takes precedence over story volume, novelty, virality or geographic balance.
 
 ### Qualification test
-A candidate may proceed only when there is a specific, current and evidenced consequence for a traveller's decision, journey, destination access, safety, cost or experience. Qualifying consequences include:
+A verified, timely event qualifies when, on the balance of probability and based on identifiable evidence, it is likely to affect travellers, travel decisions, safety, accessibility or travel arrangements. Confirmed adverse effects are not required. Report the event first; distinguish confirmed consequences from reasonably anticipated effects and give proportionate advice where useful. Do not invent disruption. Positive and informational developments qualify on evidenced traveller relevance. Preserve freshness, deduplication, source verification and publication approval.
+Qualifying categories include:
 
 - **Borders and documentation:** changes to entry, exit, transit, visas, passports, permits, border operations or required documents.
 - **Safety and health:** official advisories, verified threats, incidents or health measures that materially change traveller risk, movement or required precautions.
@@ -431,15 +432,15 @@ A candidate may proceed only when there is a specific, current and evidenced con
 - **Destination access and discovery:** a meaningful change in access, visitor facilities, attraction operations or a distinctive destination experience that a traveller can practically use.
 - **Hotels and hospitality:** a new or changed accommodation/hospitality option only when it creates a demonstrable visitor choice, access, availability, service or experience benefit. A corporate opening announcement alone is insufficient.
 - **Sustainable tourism and conservation:** a verified change in visitor access, tourism operations, conservation experience or a practical responsible-travel opportunity. Sustainability claims must be attributed and not treated as independently audited unless they are.
-- **Human-wildlife conflict:** only when there is a demonstrated effect on visitor safety, park/route access, wildlife activities or tourism operations.
+- **Human-wildlife conflict:** only when there is an evidenced actual or likely effect on visitor safety, park/route access, wildlife activities or tourism operations.
 
 ### Automatic rejection or monitoring-only
-Do not publish general crime, political developments, migration tragedies, public-health statistics, arrests, corporate announcements, conservation news or isolated incidents merely because they occur in an African country or involve a travel-related organisation. Retain them only as monitoring leads unless a specific traveller consequence is established and verified. Do not imply airport, border, park or destination disruption without evidence.
+Do not publish general crime, political developments, migration tragedies, public-health statistics, arrests, corporate announcements, conservation news or isolated incidents merely because they occur in an African country or involve a travel-related organisation. Retain them only as monitoring leads unless there is an evidenced basis for likely traveller relevance. Do not imply airport, border, park or destination disruption without evidence.
 
 ### Required traveller-impact statement
 For every candidate, record: (1) what changed; (2) exact place and affected dates; (3) who travelling is affected; (4) the specific consequence for their journey or destination experience; (5) the practical action supported by evidence; (6) original/official source and independent corroboration where appropriate; (7) event date separately from publication/update date; (8) current status; (9) confidence label; and (10) duplicate/previous-coverage check.
 
-If the traveller consequence or useful action cannot be stated clearly and supported by evidence, reject the candidate or keep it off the public briefing. Distinguish a direct travel alert from a destination feature, hospitality update or industry development; do not present them as interchangeable.
+If neither actual nor reasonably anticipated traveller relevance can be supported, reject or monitor the candidate. Advice is optional for informational news. Distinguish a direct travel alert from a destination feature, hospitality update or industry development; do not present them as interchangeable.
 
 ### Daily briefing standard
 
@@ -454,13 +455,13 @@ Include up to 10 qualified items in the briefing, including zero. Never fill a q
 Apply these rules on every daily research run:
 
 1. **Freshness:** Use East Africa Time (EAT, UTC+3). Prioritise items first published or materially updated in the preceding 24 hours. Older developments qualify only when a verifiable material change occurred within that window. Record both event date and publication/update date.
-2. **Coverage:** Search East, West, North, Central and Southern Africa, then global routes and destinations with verified traveller impact. Geographic balance is a search discipline, not a publishing quota; do not force one item per region or category.
+2. **Coverage:** Search East, West, North, Central and Southern Africa, then global routes and destinations with verified event and evidenced traveller relevance. Geographic balance is a search discipline, not a publishing quota; do not force one item per region or category.
 3. **Search sequence:** Check official alerts/notices and responsible authorities first; use credible media for discovery and independent corroboration; use Reddit/social posts only as leads. Check prior research and published posts before shortlisting.
 4. **Weather and forecasts:** Do not turn a forecast, seasonal condition or general warning into a disruption alert. Publish only when an official warning or observed condition creates a specific, evidenced risk or action for a named destination, route, service or travel date. Clearly label forecast risk versus confirmed impact. Follow the weather and natural-hazard evidence rules in TRAVELALERTS_RESEARCH.md.
 5. **Operational status:** Distinguish confirmed disruption from planned works, schedule changes, proposed policy and precautionary warnings. Verify whether the issue is active, upcoming, resolved, extended or superseded immediately before drafting.
 6. **Confidence and publication:** Use CONFIRMED, PARTLY CONFIRMED, CONFLICTING, UNVERIFIED or STALE internally. UNVERIFIED and STALE items are not public alerts; keep them in monitoring notes or reject them. Do not imply that multiple reports independently corroborate one another when they repeat the same source.
 7. **Daily selection:** Include 0–10 qualifying items in the briefing. No quota by country, region, topic or global/Africa split. Do not pad the briefing.
-8. **Per-item output:** Give an editorial headline; concise verified development; exact location and affected dates; event and update dates; affected traveller group; concrete traveller consequence; evidence-based action; current status/confidence; and direct source links. Keep alert, destination feature and commercial/industry opportunity clearly labelled as different story types.
+8. **Per-item output:** Give an editorial headline; concise verified development; exact location and affected dates; event and update dates; affected traveller group; actual or reasonably anticipated traveller consequence; evidence-based action; current status/confidence; and direct source links. Keep alert, destination feature and commercial/industry opportunity clearly labelled as different story types.
 9. **Drafting and release:** Prepare separate concise platform drafts only where requested or part of the agreed workflow. No post, alert or scheduled content is published without the user's explicit approval.
 
 **Daily stop rule:** If no candidate passes the traveller-impact and evidence gates, report that no publishable update was verified. Never manufacture a daily update.
@@ -543,4 +544,4 @@ Preserve original URL, publisher, language, original event and publication/updat
 
 
 ## Positive travel developments and incident relevance — 29 Nov 2026
-Positive travel news is eligible on equal evidence standards: new routes, restored services, reopened borders, implemented visa changes and material tourism developments. Routine schedules or normal operations alone do not establish novelty; require a verified material change or clearly requested operational status check, labelled separately from fresh news. For resolved incidents, state recovery and avoid implying ongoing disruption. Prioritise road incidents by actual traveller impact, not casualty figures alone; hold consequential unsupported claims pending corroboration. Grok editorial feedback is advisory, never factual verification or publishing approval.
+Positive travel news is eligible on equal evidence standards: new routes, restored services, reopened borders, implemented visa changes and material tourism developments. Routine schedules or normal operations alone do not establish novelty; require a verified material change or clearly requested operational status check, labelled separately from fresh news. For resolved incidents, state recovery and avoid implying ongoing disruption. Prioritise road incidents by actual or reasonably anticipated traveller impact, not casualty figures alone; hold consequential unsupported claims pending corroboration. Grok editorial feedback is advisory, never factual verification or publishing approval.

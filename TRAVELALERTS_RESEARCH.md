@@ -26,11 +26,23 @@ Every weekly run, deliver a concise read-only report for the preceding complete 
 Mandatory TikTok audit: exact queries: Middle East travel alerts (primary); Middle East flight disruptions; Middle East travel updates; Middle East flight cancellations; Dubai flight cancellations; Saudi Arabia travel restrictions; Dubai travel updates; Kenya travel updates; Africa travel alerts. Inspect Top, Videos, Photos and Users separately where accessible. Record date, exact query, market (Kenya where observable), testing account/context, tab, content identity, first account listing, first matching video and photo positions, Users visibility, results examined, absence from first 20 only if examined, screenshots/evidence where accessible. Compare against previous check and 5 November 2026 user-reported primary-query baseline: first visible account listing in Top, no observed video, photo within first seven (approximate). Personalised results are not universal rankings. Table must show query, Top account, first video, first photo, Users, change, analytics/evidence limitations. Use Creator Search Insights and TikTok Studio search demand, views, impressions, CTR and traffic where accessible; report unavailable metrics and request necessary exports/screenshots only. Preserve trust-first editorial standards; distinguish algorithm facts from hypotheses.
 
 ## Audience-informed discovery and research quality — 30 November 2026
-- For broad briefings, preserve all five African regions and all existing discovery categories. Give additional discovery attention to nationality-specific visa and immigration changes, border access, African–Gulf travel corridors, airline connectivity and service restoration; urgent verified developments elsewhere retain priority. Targeted research remains within the requested scope.
+- Apply Adaptive Discovery Layers below; preserve all existing discovery categories. Targeted research remains within the requested scope.
 - Use accessible verified weekly audience analytics and recurring actual viewer questions as discovery leads, not evidence of travel events or algorithm behaviour. Check official immigration, consular, carrier and airport sources for affected nationalities, eligibility, effective dates, routes and operational status. Never infer blanket restrictions from individual experiences.
 - Each weekly audience review must identify evidence-backed research gaps and specific discovery priorities for subsequent daily research; distinguish observed performance from hypotheses. Use the latest accessible review when researching, without blocking research if unavailable. Do not invent metrics, questions or rankings.
 - Evaluate research against actual missed significant stories, verified freshness, accuracy, traveller usefulness and unchanged duplicates. Investigate the specific source or discovery gap before proposing new tools or removing existing capabilities. Competitor comparisons require observed publication times and comparable coverage; do not claim superiority without evidence.
 - Keep routine output concise: verified findings, direct per-item sources, practical implications and material limitations only. No process narration or artificial quotas. Preserve all existing verification, multilingual, continuity, cost and publication safeguards.
+
+## Adaptive Discovery Layers (1 December 2026)
+
+Research uses three complementary layers so coverage remains broad and can evolve:
+
+1. **Baseline regional coverage** — On every broad run, independently consider developments across East, West, North, Central and Southern Africa, plus material global items affecting African travellers. Positive connectivity and facilitation changes are searched with the same diligence as disruptions.
+
+2. **Standing Corridors** — A short, reviewed list of high-volume or high-impact routes and issue types that repeatedly affect the audience. Items are added or retired during monthly source and quality reviews. Current examples (illustrative, not exhaustive): major East African land borders, key African–Gulf air and visa corridors, and major national aviation windows during known event periods.
+
+3. **Seasonal / Emerging Windows** — Temporary elevated attention for defined periods (national holidays, summits, weather seasons, sudden outbreak or policy shifts) or newly observed patterns. These are activated only while evidence supports elevated relevance and are closed when the window ends.
+
+Do not treat any layer as a quota. Report only verified material changes or clear traveller value. Unchanged items require no public output.
 
 ## Mandatory extra — Official, industry and legislative updates (29 November 2026)
 

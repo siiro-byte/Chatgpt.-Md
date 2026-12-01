@@ -36,3 +36,11 @@ All registries inherit the standing project spending policy: default paid spend 
 ## Important
 
 GitHub is persistent storage. Adding a file here does not automatically install it as ChatGPT memory, Custom Instructions or Project Knowledge. For repeated use, add the relevant registry file to the matching ChatGPT Project's files and instruct the project to consult it before research.
+
+## Travel Alerts.ke — Registry maintenance principles
+
+- Keep a living matrix of national primary authorities (immigration, CAA, health, meteorological, border/OSBP), expandable by country and region. Maintain entries in the Travel Alerts.ke source registry with country, region, authority, category, official URL, language, last confirmed working date, link status and coverage notes.
+- Record the date each primary link was last confirmed working; never invent verification dates. Link accessibility is not evidence of current information.
+- Actively seek and add strong local-language official and specialist sources, especially in under-covered regions.
+- Treat the registry as a starting directory, not a closed list. Discover better primary sources and record them; retain historical entries when replacing links.
+- Maintain progressively during research, not as an exhaustive pre-sweep gate. Use authorized storage and existing free resources; disclose access or write failures.

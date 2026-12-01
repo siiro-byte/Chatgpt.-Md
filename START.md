@@ -8,6 +8,9 @@ Read this first for every Travel Alerts.ke research request. Accuracy and travel
 - [TRAVELALERTS_MULTILINGUAL.md](TRAVELALERTS_MULTILINGUAL.md): mandatory multilingual procedure for substantial research.
 - Load relevant specialist skills when accessible; use TRAVELALERTS_PUBLISHING.md for publishing tasks. Existing policies remain in force. If retrieval fails, use accessible synchronized copies and disclose material gaps.
 
+## Local-first research (mandatory)
+For each country or region, begin discovery with domestic websites: local and regional newsrooms (including native-language editions), national and regional government and agency websites, and local specialist, tourism, aviation and transport sources. Inspect original websites directly where accessible; do not rely solely on international search results or foreign advisories. Then search international websites for supplementary coverage, cross-border developments and independent corroboration. Use the responsible primary authority for regulatory and operational claims regardless of discovery order. Urgent credible international leads may be investigated immediately without skipping domestic discovery. If local access fails, try alternative local sources and languages, then disclose the gap. Do not treat inaccessible sites as evidence of no news.
+
 ## Research sequence
 1. Scope: targeted, broad or enhanced; broad research covers East, West, North, Central and Southern Africa, then material global developments. Kenya qualifies equally when travellers are affected; exclude items that matter only to Kenyans or to one country's residents.
 2. History: check accessible prior coverage, publication history and dated prior status before discovery. Disclose history gaps; never invent novelty.

@@ -73,6 +73,23 @@ Use the same model-agnostic prompt files. Adapt only the tool-specific instructi
 | `prompt-library/TEST-REPORT.md` | Recorded prompt test coverage and status |
 | `agent-skills/README.md` | Imported agent skills and compatibility notes |
 
+## Travel Alerts.ke research files
+
+Start with `START.md`. It routes to the other files below; none of them loads automatically into an assistant, so supply them through a Project, Custom Instructions or file upload.
+
+| File | Role |
+|---|---|
+| `START.md` | Entry point and research sequence for every Travel Alerts.ke request |
+| `CHATGPT.md` | Governing policy and working principles |
+| `TRAVELALERTS_RESEARCH.md` | Detailed execution, specialist verification, mandatory extras and weekly audience protocol |
+| `SOURCE_REGISTRY_INDEX.md` | Index of project source registries (the Travel Alerts registry lives in the `travel-alerts-ke` repository) |
+| `TRAVELALERTS_MULTILINGUAL.md` | Multilingual discovery procedure |
+| `TRAVELALERTS_PUBLISHING.md` | Approved publishing procedure |
+| `RESEARCH_CONNECTIONS_REGISTER.md` | Verified access status of research and publishing connections |
+| `CHATGPT_CUSTOM_INSTRUCTIONS.txt` | Text to paste into ChatGPT Custom Instructions or a Project |
+| `GEMINI_RESEARCH_RULES.md` | Gemini research responsibilities |
+| `data/` | Content log and validation records |
+
 ## How the components work
 
 - **Working-principle documents** define general behaviour: understand the goal, prefer simple solutions, preserve existing work, distinguish evidence from assumptions, verify results and report limitations.

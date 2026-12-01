@@ -2,7 +2,7 @@
 
 **Purpose:** Central index of research services, their intended role, verified ChatGPT access status, account restrictions and cost controls.
 
-**Status checked:** 11 November 2026 (Buffer row and Buffer verification entry re-checked 20 November 2026)  
+**Status checked:** 11 November 2026 (Buffer row and Buffer verification entry re-checked 20 November 2026; GitHub row and entry re-checked 1 December 2026)  
 **Maintenance rule:** Update this file only after a live connector check or a confirmed account change. Tool availability is not proof that an external account is connected. A successful browser sign-in is not proof that ChatGPT's connector authorization has switched accounts.
 
 ## 1. Research and intelligence sources
@@ -10,7 +10,7 @@
 | Service | Intended use | ChatGPT access status | Account / limitation | Cost control |
 |---|---|---|---|---|
 | ChatGPT web research | Public web research, current reporting and source discovery | Available | Public-web access; does not imply access to private accounts | Use public sources first |
-| GitHub | Read project instructions, research registers and working documents | Verified | Authenticated GitHub access; repositories under `siiro-byte` were listed and relevant files read | No paid operation performed |
+| GitHub | Read and update project instructions, research registers and working documents | Verified (read and write) | Authenticated GitHub access; repositories under `siiro-byte` were listed and relevant files read. Write access verified 1 Dec 2026 through Composio: commits to `main` in `travel-alerts-ke` and `Chatgpt.-Md` succeeded | No paid operation performed |
 | Windsor.ai | Cross-platform analytics and connected data reporting | Connected; data reads restricted | Current workspace returned 12 connected accounts. The Free plan's one-account limit blocks reads until the account limit is resolved. Do not disconnect or upgrade without approval. | No upgrade or paid call without fresh approval |
 | Windsor.ai — YouTube | YouTube channel analytics through Windsor | Not verified | Latest connector check did not return a YouTube account. A browser message saying authorization succeeded is not sufficient to establish data access. | No further paid action without approval |
 | Metricool | Social publishing and performance analytics | Connector profiles available | Two Metricool connection profiles are exposed: **Primary** and **Metricool**. This confirms connector profiles, not which brands or channels each profile can access. Verify brand/account scope before analysis or publishing. | Use existing access; no paid upgrade without approval |
@@ -21,6 +21,7 @@
 | Notion | Workspace research and knowledge capture | Not verified in this access review | Do not assume a workspace is connected | No paid action without approval |
 | Composio | Orchestration across authorized external services | Tool available; target-app authorization must be checked per workflow | A Composio tool being available does not establish that a particular app account is authorized | Inspect usage/cost before calls; no paid use without approval |
 | Buffer (via Composio) | Approved X publishing for @travelalertss; sent-post history for the content log | Connected. Checked 20 Nov 2026 (read-only): the travelalertss X channel was returned as connected and unlocked, with publishing enabled | A Karen Interiors D&D Facebook channel is listed but disconnected. Publishing requires the editor's explicit approval of the exact text and a fresh channel ID from `BUFFER_GET_ACCOUNT_CONTEXT` each run. A quota failure is not a disconnection. | Use existing access; no upgrade or paid action without approval |
+| Pippit Bridge | Image and video generation for supporting visuals | Documented only; not installed or connected | See `PIPPIT_BRIDGE.md` in the `travel-alerts-ke` repository. Needs a trusted computer with Node.js and a Pippit access key entered only through the upstream local enrollment flow | Generation may incur Pippit account charges; no paid test without approval |
 
 ## 2. Project source registers
 
@@ -72,5 +73,6 @@ Before using a connected analytics or research service:
 | 11 Nov 2026 | Windsor.ai YouTube connector | No YouTube account appeared in the returned connected-account list |
 | 11 Nov 2026 | Metricool connection profiles | Two profiles, Primary and Metricool, exposed by connector tool schema; brand-level scope still requires live verification |
 | 20 Nov 2026 | Buffer account context and recent sent posts (read-only) | travelalertss X channel connected and unlocked; Karen Interiors D&D Facebook channel disconnected; sent posts read to update the content log |
+| 1 Dec 2026 | GitHub write through Composio | Commits to `main` in `travel-alerts-ke` and `Chatgpt.-Md` succeeded; files read back from GitHub matched the committed content |
 
 **Important:** This register records access evidence available at the time of checking. It is not a guarantee that a provider's service, account permissions, plan or connector state will remain unchanged.

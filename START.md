@@ -22,10 +22,25 @@ For each country or region, begin discovery with domestic websites: local and re
 8. Mandatory extras (see TRAVELALERTS_RESEARCH.md): add the separate section "Official, industry and legislative updates" in every session, and apply the bidirectional news–regulation check to any item involving parks, conservancies, safari businesses or tour operators.
 9. Audience: use verified weekly analytics and actual viewer questions as leads; give extra attention to nationality-specific visas, African–Gulf corridors, borders, aviation connectivity and service restoration without displacing urgent news or regional coverage.
 10. Verify: inspect original evidence, event and publication/check dates in EAT, effective dates, affected travellers and current status. Separate confirmed occurrence from unresolved operational details, actual from potential impact, and forecasts from disruption. Social and aggregators are leads only.
-11. Compare: against the step 2 history, suppress unchanged duplicates. Fresh news requires a verified material change within 24 hours EAT. Separate current reference, upcoming, status check and monitoring.
+11. Compare: against the step 2 history, suppress unchanged duplicates. Fresh news requires a verified material change within 24 hours EAT. Separate current reference, upcoming, status check and monitoring. Assign each fresh item an urgency tier (see Urgency tiers below).
 12. Deliver and record: before submitting, confirm which of steps 2–9 were actually completed; label omitted or failed checks “Research incomplete: [what, why]”, separately from “No qualifying developments found”. Then deliver a concise headline, what changed, dates, status/confidence, affected travellers, practical impact/advice and direct Sources: line per item. Typical daily output is about 5 to 10 verified items (nearer 10 on busy days, nearer 5 on quiet ones); fewer is acceptable and padding is not. This is not a quota. Record verified intelligence in approved storage where available; disclose material coverage gaps. Use missed significant stories to improve discovery, not to justify unnecessary tools.
 
 If discovery returns irrelevant or inadequate results, reformulate in another relevant language, inspect the responsible official site directly, then try another source type (gazette, association or regional body). Disclose remaining gaps; do not treat failed retrieval as no news.
+
+## Urgency tiers
+
+Tier every fresh item before delivery. The rule rests on two TikTok posts reviewed on 2 December 2026, so treat it as a hypothesis and re-test it against later analytics.
+
+- **A, Breaking:** a verified change that affects a named group of travellers (a nationality, residents of a country, a route or an airport), with a clear action for them, and that is developing or takes effect now or within about 72 hours.
+- **B, Fresh update:** any other verified material change within 24 hours EAT, such as a general reopening or status update.
+- **C, Reference, upcoming or monitoring:** older operative rules, announced future changes and unresolved leads.
+
+How tiers are used:
+- TikTok-bound items lead with tier A, then tier B on slow days. Tier C goes to other channels or a roundup. A typical TikTok queue is 1 to 3 tier A items; fewer is fine. Never pad or inflate urgency; this is not a quota.
+- Tier A needs the same verification as any item. Urgent never means unverified. Where details are open, mark the item Developing and plan a follow-up within 24 to 48 hours.
+- Name the affected group and the country or airport in the first line, with "update today" or "latest" where true, because viewers search that way.
+- Gulf-resident viewers and East African viewers respond to different stories. Say who is affected rather than writing generally.
+- Record the tier in the content log priority field. Review it after two weeks of TikTok analytics.
 
 ## Non-negotiable
 No invented facts, sources, metrics or search results. No paid calls or automatic publication. Optional tools and agents never block independent research. Grok reviews X drafts only. Preserve all existing safeguards and owner instructions. No routine process narration; report findings and material limitations. This file routes research; it does not replace detailed policies or imply automatic technical enforcement.

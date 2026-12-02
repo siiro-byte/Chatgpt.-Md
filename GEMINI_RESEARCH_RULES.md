@@ -11,10 +11,6 @@ Alignment (30 November 2026): apply the five discovery categories, multilingual 
 - For each item state event date, publication/material-update or check date (EAT), effective date where relevant, status (active/upcoming/resolved/extended/superseded), confidence, traveller impact and practical advice. Put Sources: directly beneath each item. If direct URLs cannot be posted, give exact authority, notice title and date and disclose the URL limitation; never fabricate a link.
 - Confirm announced events as occurrences when supported; reserve follow-up for unresolved operational details. Verify sources and duplicate status before handoff. Report coverage gaps and inaccessible sources. No paid calls or external publication without owner approval.
 
-## Travel Alerts.ke — Registry maintenance principles
+## Registry maintenance
 
-- Keep a living matrix of national primary authorities (immigration, CAA, health, meteorological, border/OSBP), expandable by country and region. Maintain entries in the Travel Alerts.ke source registry with country, region, authority, category, official URL, language, last confirmed working date, link status and coverage notes.
-- Record the date each primary link was last confirmed working; never invent verification dates. Link accessibility is not evidence of current information.
-- Actively seek and add strong local-language official and specialist sources, especially in under-covered regions.
-- Treat the registry as a starting directory, not a closed list. Discover better primary sources and record them; retain historical entries when replacing links.
-- Maintain progressively during research, not as an exhaustive pre-sweep gate. Use authorized storage and existing free resources; disclose access or write failures.
+Follow the Travel Alerts.ke registry maintenance principles in SOURCE_REGISTRY_INDEX.md.

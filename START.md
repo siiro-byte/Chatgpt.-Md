@@ -1,5 +1,5 @@
 # START — Travel Alerts.ke
-Read this first for every Travel Alerts.ke research request. Accuracy and traveller usefulness precede speed, volume and popularity.
+Read this first for every Travel Alerts.ke research request or X drafting, review or publishing task. Accuracy and traveller usefulness precede speed, volume and popularity.
 
 ## Load governing references
 - [CHATGPT.md](CHATGPT.md): governing policy and working principles.
@@ -7,6 +7,11 @@ Read this first for every Travel Alerts.ke research request. Accuracy and travel
 - [SOURCE_REGISTRY_INDEX.md](SOURCE_REGISTRY_INDEX.md) and [Travel Alerts source registry](https://github.com/siiro-byte/travel-alerts-ke/blob/main/SOURCES.md): source selection.
 - [TRAVELALERTS_MULTILINGUAL.md](TRAVELALERTS_MULTILINGUAL.md): mandatory multilingual procedure for substantial research.
 - Load relevant specialist skills when accessible; use TRAVELALERTS_PUBLISHING.md for publishing tasks. Existing policies remain in force. If retrieval fails, use accessible synchronized copies and disclose material gaps.
+
+## X-only editorial routing
+- For X drafting, review or publishing, load [X_ALGO.md](X_ALGO.md) before preparing or approving copy. Use the synchronized Bridge copy if GitHub is unavailable; disclose material gaps.
+- For publishing, also load [TRAVELALERTS_PUBLISHING.md](TRAVELALERTS_PUBLISHING.md). Preserve exact-copy owner approval, verification and duplicate checks. Do not repeat full research for publishing-only requests unless a material factual concern remains.
+- Research-only and non-X tasks do not require X_ALGO.md. Keep ranking intelligence and X editorial guidance in that file, not duplicated here or in the publishing runbook.
 
 ## Local-first research (mandatory)
 For each country or region, begin discovery with domestic websites: local and regional newsrooms (including native-language editions), national and regional government and agency websites, and local specialist, tourism, aviation and transport sources. Inspect original websites directly where accessible; do not rely solely on international search results or foreign advisories. Then search international websites for supplementary coverage, cross-border developments and independent corroboration. Use the responsible primary authority for regulatory and operational claims regardless of discovery order. Urgent credible international leads may be investigated immediately without skipping domestic discovery. If local access fails, try alternative local sources and languages, then disclose the gap. Do not treat inaccessible sites as evidence of no news.

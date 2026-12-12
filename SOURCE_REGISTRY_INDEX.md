@@ -9,6 +9,7 @@ This index connects the source directories for the user's active projects. Each 
 | Travel Alerts.ke | https://github.com/siiro-byte/travel-alerts-ke/blob/main/SOURCES.md | [CHATGPT.md](https://github.com/siiro-byte/Chatgpt.-Md/blob/main/CHATGPT.md) and [TRAVELALERTS_RESEARCH.md](https://github.com/siiro-byte/Chatgpt.-Md/blob/main/TRAVELALERTS_RESEARCH.md) |
 | KA-IN | [KA-IN_SOURCES.md](https://github.com/siiro-byte/ka-in/blob/main/KA-IN_SOURCES.md) (private repository) | KA-IN project decisions and brand requirements in the active project context |
 | TikTok Growth Intelligence | https://github.com/siiro-byte/Tiktok-growth-intelligence-system/blob/main/SOURCES.md | [Experiment log and testing rules](https://github.com/siiro-byte/Tiktok-growth-intelligence-system/blob/main/README.md) |
+| Vegie Plus Nairobi | [SOURCES.md](https://github.com/siiro-byte/vegie-plus-nairobi/blob/main/SOURCES.md) (private; authorized access only) | [MASTER_GUIDE.md](https://github.com/siiro-byte/vegie-plus-nairobi/blob/main/MASTER_GUIDE.md), [START.md](https://github.com/siiro-byte/vegie-plus-nairobi/blob/main/START.md) and [VEGIEPLUS_RESEARCH.md](https://github.com/siiro-byte/vegie-plus-nairobi/blob/main/VEGIEPLUS_RESEARCH.md) |
 
 ## How to use
 

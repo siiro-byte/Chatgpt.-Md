@@ -1,5 +1,5 @@
 # START — Travel Alerts.ke
-Read this first for every Travel Alerts.ke research request or X drafting, review or publishing task. Accuracy and traveller usefulness precede speed, volume and popularity.
+Read this first for every Travel Alerts.ke research request, flyer creation/revision/review, or X drafting, review or publishing task. Accuracy and traveller usefulness precede speed, volume and popularity.
 
 ## Load governing references
 - [CHATGPT.md](CHATGPT.md): governing policy and working principles.
@@ -7,6 +7,10 @@ Read this first for every Travel Alerts.ke research request or X drafting, revie
 - [SOURCE_REGISTRY_INDEX.md](SOURCE_REGISTRY_INDEX.md) and [Travel Alerts source registry](https://github.com/siiro-byte/travel-alerts-ke/blob/main/SOURCES.md): source selection.
 - [TRAVELALERTS_MULTILINGUAL.md](TRAVELALERTS_MULTILINGUAL.md): mandatory multilingual procedure for substantial research.
 - Load relevant specialist skills when accessible; use TRAVELALERTS_PUBLISHING.md for publishing tasks. Existing policies remain in force. If retrieval fails, use accessible synchronized copies and disclose material gaps.
+
+## Flyer creative routing (mandatory)
+- Before any Travel Alerts.ke flyer creation, revision, or creative review, load [TRAVELALERTS_CREATIVE.md](TRAVELALERTS_CREATIVE.md) and the latest accessible owner-approved flyer and original logo. Follow the fixed brand direction and pre-delivery visual gate; disclose missing assets and do not claim exact fidelity without verification.
+- For flyer-only tasks, reuse the verified story and existing evidence; do not repeat full research unless a material accuracy concern remains. Separate requested flyers into standalone images. Publishing-only requests reuse the approved asset.
 
 ## X-only editorial routing
 - For X drafting, review or publishing, load [X_ALGO.md](X_ALGO.md) before preparing or approving copy. Use the synchronized Bridge copy if GitHub is unavailable; disclose material gaps.

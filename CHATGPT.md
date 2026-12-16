@@ -156,3 +156,7 @@ The maintained source directory for active projects is indexed in [SOURCE_REGIST
 
 ## Alignment — 30 November 2026
 The eight editorial capabilities are breaking travel news; destination safety; travel health; regulatory and visa intelligence; aviation and transport; traveller services; tourism and destination intelligence; and global travel intelligence. Marketing & Audience Growth Intelligence is the ninth, separate capability; follow the weekly protocol in TRAVELALERTS_RESEARCH.md. The five discovery categories and confidence rules in that guide apply across all eight capabilities. Specialist multilingual discovery is mandatory for substantial research, while supplementary tools remain optional. Crosswalk may hold approved private research files and coordination notes; Grok is exclusively an X editorial reviewer, never a research gate. Current explicit owner instructions govern Bridge usage.
+
+
+## Editorial reporting principle — 16 December 2026
+Deliver research as authoritative, concise, neutral, explanatory travel journalism using the inverted pyramid: most consequential verified facts first, supporting context and traveller implications next. Hard-hitting means material impact, never sensationalism. Explain causes only where established. Keep procedural diagnostics subordinate to news, disclose material gaps concisely, and preserve all freshness, verification, road trending-only and duplicate-suppression rules. Follow the detailed delivery standard in TRAVELALERTS_RESEARCH.md.

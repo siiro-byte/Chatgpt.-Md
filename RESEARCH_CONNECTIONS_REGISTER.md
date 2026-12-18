@@ -2,7 +2,7 @@
 
 **Purpose:** Central index of research services, their intended role, verified ChatGPT access status, account restrictions and cost controls.
 
-**Status checked:** 11 November 2026 (Buffer row and Buffer verification entry re-checked 20 November 2026; GitHub row and entry re-checked 1 December 2026)  
+**Status checked:** 18 December 2026 (Perplexity, Apify and APIVerve updated 18 December 2026; Buffer row and Buffer verification entry re-checked 20 November 2026; GitHub row and entry re-checked 1 December 2026)  
 **Maintenance rule:** Update this file only after a live connector check or a confirmed account change. Tool availability is not proof that an external account is connected. A successful browser sign-in is not proof that ChatGPT's connector authorization has switched accounts.
 
 ## 1. Research and intelligence sources
@@ -11,6 +11,9 @@
 |---|---|---|---|---|
 | ChatGPT web research | Public web research, current reporting and source discovery | Available | Public-web access; does not imply access to private accounts | Use public sources first |
 | GitHub | Read and update project instructions, research registers and working documents | Verified (read and write) | Authenticated GitHub access; repositories under `siiro-byte` were listed and relevant files read. Write access verified 1 Dec 2026 through Composio: commits to `main` in `travel-alerts-ke` and `Chatgpt.-Md` succeeded | No paid operation performed |
+| Perplexity AI (via Composio) | Cited follow-up verification, cross-referencing and deep context on confirmed alerts | Connected (verified 18 Dec 2026) | `perplexityai_forrad-stumer` is the sole active default account; 4 invalid/non-functional accounts removed 18 Dec 2026 | Use existing included access; no paid upgrade without approval |
+| Apify (via Composio instant account) | 24-hour timestamped Google News discovery (`APIFY_SEARCH_GOOGLE_NEWS`) and official X handle checks (`APIFY_SCRAPE_TWITTER_POSTS`) | Connected via Composio instant account (verified 18 Dec 2026) | `APIFY_SEARCH_GOOGLE_NEWS` (`1d`/`1h` timeframes) and `APIFY_SCRAPE_TWITTER_POSTS` are enabled on the instant account; custom actors require connecting a personal Apify account. Free-tier X scraper is limited to 5 runs/month and 10 results/run | Metered instant-account calls are tiny (e.g. ~$0.004 per multi-country news run); cap `maxItems` and reserve X scraping for high-priority corridors |
+| APIVerve MCP | RSS-to-JSON conversion (`APIVERVE_MCP_RS_STO_JSON`) | Not connected / Skipped (18 Dec 2026) | Requires APIVerve API key; consumes 10 credits per RSS call and requires paid plan after free credits | Skipped to preserve zero-paid-API (KES 0) mandate; prefer direct RSS polling via GitHub Actions |
 | Windsor.ai | Cross-platform analytics and connected data reporting | Connected; data reads restricted | Current workspace returned 12 connected accounts. The Free plan's one-account limit blocks reads until the account limit is resolved. Do not disconnect or upgrade without approval. | No upgrade or paid call without fresh approval |
 | Windsor.ai — YouTube | YouTube channel analytics through Windsor | Not verified | Latest connector check did not return a YouTube account. A browser message saying authorization succeeded is not sufficient to establish data access. | No further paid action without approval |
 | Metricool | Social publishing and performance analytics | Connector profiles available | Two Metricool connection profiles are exposed: **Primary** and **Metricool**. This confirms connector profiles, not which brands or channels each profile can access. Verify brand/account scope before analysis or publishing. | Use existing access; no paid upgrade without approval |
@@ -74,5 +77,6 @@ Before using a connected analytics or research service:
 | 11 Nov 2026 | Metricool connection profiles | Two profiles, Primary and Metricool, exposed by connector tool schema; brand-level scope still requires live verification |
 | 20 Nov 2026 | Buffer account context and recent sent posts (read-only) | travelalertss X channel connected and unlocked; Karen Interiors D&D Facebook channel disconnected; sent posts read to update the content log |
 | 1 Dec 2026 | GitHub write through Composio | Commits to `main` in `travel-alerts-ke` and `Chatgpt.-Md` succeeded; files read back from GitHub matched the committed content |
+| 18 Dec 2026 | Perplexity, Apify & APIVerve check via Composio | 4 invalid Perplexity accounts removed (`perplexityai_forrad-stumer` active default); `APIFY_SEARCH_GOOGLE_NEWS` and `APIFY_SCRAPE_TWITTER_POSTS` confirmed active on instant account; `apiverve_mcp` skipped due to credit-based paid model |
 
 **Important:** This register records access evidence available at the time of checking. It is not a guarantee that a provider's service, account permissions, plan or connector state will remain unchanged.

@@ -39,10 +39,11 @@ Output **only** the structure below. Do not add intros, tables of old baselines,
 
 **[Region] — [YYYY-MM-DD] | Checked: [HH:MM EAT]**
 
-### [Tier A/B] [Country] — [City/Corridor]: [1-Line Factual Headline]
+### [Tier A/B/C] [Country] — [City/Corridor]: [1-Line Factual Headline]
 - **Delta (24h):** What changed.
 - **Dates:** Event [date] | Reported [date] | Status: [Active/Developing/Confirmed]
 - **Traveller Impact:** Who is affected + 1 concrete action.
+- **Official X Handle(s):** @handle *(for monitoring/tagging on X; omit if unverified)*
 - **Source:** [Publisher](direct-url)
 
 ### Official & Legislative Updates *(include only if a new directive or effective date exists)*

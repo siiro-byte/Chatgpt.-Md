@@ -1,5 +1,5 @@
 # X_ALGO — Travel Alerts.ke
-Updated 4 December 2026. Scope: X drafting, editorial review and pre-publication checks only. Research policy remains in CHATGPT.md and TRAVELALERTS_RESEARCH.md; publishing mechanics and approval remain in TRAVELALERTS_PUBLISHING.md.
+Updated 18 December 2026. Scope: X drafting, editorial review and pre-publication checks only. Research policy remains in CHATGPT.md and TRAVELALERTS_RESEARCH.md; publishing mechanics and approval remain in TRAVELALERTS_PUBLISHING.md.
 
 ## Ranking intelligence
 Source: Grok editorial note on Bridge travelalertsxreview, #n56z2c, 4 December 2026. Reported Phoenix ranking coefficients (provisional, not independently verified against a dated code revision):
@@ -25,6 +25,7 @@ Dwell time and post clicks are reported attention signals. The reported ~48-hour
 - Prioritize timely, useful, shareable intelligence, not engagement bait. Use concise, scannable language and concrete traveller action.
 - Keep each ordinary X post within 280 characters (prefer under 260); account for platform-weighted character counting.
 - Use a country flag where appropriate and 1–3 precise hashtags. Avoid excessive emojis, tags and repeated authority mentions.
+- **Relevant authority / operator tagging (18 Dec 2026):** For every Travel Alerts.ke X post or thread announcing an operational change, closure, advisory, strike, or new traveller service, tag the verified official X handle of the responsible authority, operator, or provider (e.g., `@KeNHAKenya`, `@SafaricomPLC`, `@MPESAKenya`, `@kwskenya`) directly in the post or final post of the thread — not only when asking a question. Verify the handle exists before tagging; if unverified or none exists, use the plain-text name instead. Keep tags tight (1–2 accounts) and stay strictly within 280 characters.
 - Preserve dates, attribution, qualifiers and verified meaning. Never add unsupported claims or urgency. Distinguish confirmed events from unresolved operational details.
 - Check story-level duplication and prior publication. Include a credible source or source link where practical; retain sources in the review handoff.
 - Do not ask for likes, replies, shares or follows. Avoid generic announcements without traveller value.

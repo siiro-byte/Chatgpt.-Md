@@ -20,8 +20,8 @@ Router and output contract for every Travel Alerts.ke research, flyer, or X task
 ## 3. Internal Research Workflow (Execute Silently)
 1. **Scope & History:** Set the region/country and check prior status in accessible memory/repo so duplicates are suppressed.
 2. **Hard-Hitting First Pass:** Scan urgent security, major incidents, aviation/rail/maritime/border disruptions, visa changes, and health emergencies.
-3. **Local-First & Multilingual:** Check domestic newsrooms, national ministries/agencies (aviation, immigration, met, police, tourism), and native-language editions before international wires.
-4. **Road Corridor Check:** Check major road corridors for qualifying incidents per `TRAVELALERTS_RESEARCH.md`.
+3. **Local-First & Multilingual:** Directly check domestic and native-language newsrooms listed in `SOURCES.md` (not broad web queries alone), plus national ministries/agencies (aviation, immigration, met, roads, police, tourism) before international wires.
+4. **Road Corridor Check:** For every country in scope, explicitly search named priority corridors from `SOURCES.md` (or discover via checklist) in English and local-language terms, plus highway/traffic-police notices per `TRAVELALERTS_RESEARCH.md`. Never silently drop a credible single-source 24h major-road blockage — keep it out of Tier A/B/C and list it in `Gap:`.
 5. **Official & Legislative Check:** Capture new directives, effective dates, or regulatory changes.
 6. **Verify & Tier:** Confirm event date vs. publication date (EAT), status, and primary source. Assign tier:
    - **Tier A (Breaking):** Active/imminent (within ~72h) disruption affecting a named group/route/airport with clear action.
@@ -29,12 +29,12 @@ Router and output contract for every Travel Alerts.ke research, flyer, or X task
    - **Tier C (Upcoming/Official):** Confirmed future effective-date change only (do **not** dump old standing rules).
 
 ## 4. Silent Pre-Output Gate (Strip Anything That Fails)
-- [ ] Event or material delta within 24h EAT? *(If NO → delete.)*
+- [ ] Event or material delta within 24h EAT, verified from **article-body / official-notice date** (not merely a CMS `updated` timestamp)? *(If NO → delete and log internally as stale.)*
 - [ ] Direct, practical impact on travellers? *(If NO → delete.)*
 - [ ] Strictly one country/corridor per block? *(If NO → split.)*
 - [ ] Direct source link attached? *(If NO → delete.)*
 
-## 5. Mandatory Output Template — 18 December 2026
+## 5. Mandatory Output Template — 19 December 2026
 Output **only** the structure below. Do not add intros, tables of old baselines, or process logs.
 
 **[Region] — [YYYY-MM-DD] | Checked: [HH:MM EAT]**
@@ -51,4 +51,6 @@ Output **only** the structure below. Do not add intros, tables of old baselines,
 
 **If nothing qualifies in the last 24h, output only this single line:**
 > No qualifying 24h updates for [Region] as of [YYYY-MM-DD HH:MM EAT].
-*(Optional 1-line addition only if a critical source failed to load: `Gap: [what failed].`)*
+
+**Closing `Gap:` line (include whenever applicable, whether items qualify or not):**
+*Gap: [named priority corridors checked/unchecked; inaccessible critical or live X/traffic feeds; any credible single-source 24h major-road lead withheld under the trending-only gate with source URL and unverified status].*

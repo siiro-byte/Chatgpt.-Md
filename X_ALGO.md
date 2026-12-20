@@ -1,5 +1,5 @@
 # X_ALGO — Travel Alerts.ke
-Updated 18 December 2026. Scope: X drafting, editorial review and pre-publication checks only. Research policy remains in CHATGPT.md and TRAVELALERTS_RESEARCH.md; publishing mechanics and approval remain in TRAVELALERTS_PUBLISHING.md.
+Updated 20 December 2026. Scope: X drafting, editorial review and pre-publication checks only. Research policy remains in CHATGPT.md and TRAVELALERTS_RESEARCH.md; publishing mechanics and approval remain in TRAVELALERTS_PUBLISHING.md.
 
 ## Ranking intelligence
 Source: Grok editorial note on Bridge travelalertsxreview, #n56z2c, 4 December 2026. Reported Phoenix ranking coefficients (provisional, not independently verified against a dated code revision):
@@ -19,6 +19,15 @@ Source: Grok editorial note on Bridge travelalertsxreview, #n56z2c, 4 December 2
 | Report | ~-234 |
 
 Dwell time and post clicks are reported attention signals. The reported ~48-hour ranking window and engagement-bait penalty are also provisional. Coefficients are not guaranteed reach multipliers. Check the current public ranking code and dated revision before asserting exact weights as fact; use observed account analytics to test hypotheses. Do not spend credits without approval or make algorithm verification a blocker for routine editorial work.
+
+## Silent pre-draft gate (20 Dec 2026 — run BEFORE showing first draft)
+Every first draft must pass all checks before output so the draft doesn't require a separate "Critic" pass to fix routine gaps:
+- [ ] **Event date anchor:** Include the verified event date or range (e.g., `(Dec 18–19)`), never leave freshness ambiguous.
+- [ ] **Status qualifier:** Explicitly distinguish active/confirmed impacts from unconfirmed or "not yet closed" developments to avoid alarmism.
+- [ ] **Mobile-first phrasing & zero repetition:** Replace formal report wording (e.g., "electricity load distribution station" → "power substation"); never repeat the same keyword across back-to-back sentences.
+- [ ] **Verified tags & hashtags:** Place 1–2 verified `@handles` (or plain-text names if unverified) and 1–3 precise `#hashtags` directly in the draft—do not start a post with an `@mention`.
+- [ ] **Actionable detail + labels:** Label phone numbers or detour routes clearly (e.g., `KeNHA toll-free help:`, `Detour:`).
+- [ ] **Character budget:** Keep every post under 265 characters (strictly ≤ 280 including platform-weighted URLs/emojis).
 
 ## Editorial checklist
 - Lead with country/region and the specific material development; name the affected traveller group or route where relevant.

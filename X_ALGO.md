@@ -27,6 +27,7 @@ Every first draft must pass all checks before output so the draft doesn't requir
 - [ ] **Mobile-first phrasing & zero repetition:** Replace formal report wording (e.g., "electricity load distribution station" → "power substation"); never repeat the same keyword across back-to-back sentences.
 - [ ] **Verified tags & hashtags:** Place 1–2 verified `@handles` (or plain-text names if unverified) and 1–3 precise `#hashtags` directly in the draft—do not start a post with an `@mention`.
 - [ ] **Actionable detail + labels:** Label phone numbers or detour routes clearly (e.g., `KeNHA toll-free help:`, `Detour:`).
+- [ ] **24-hour delta & standing-reference ban:** Require a verified operational change, incident, closure, curfew, or advisory-level delta within 24 hours (EAT); ban standalone `REFERENCE` or unchanged standing-advisory posts from the main X draft queue.
 - [ ] **Character budget:** Keep every post under 265 characters (strictly ≤ 280 including platform-weighted URLs/emojis).
 
 ## Editorial checklist

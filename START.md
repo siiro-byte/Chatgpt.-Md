@@ -75,3 +75,4 @@ Output **only** the structure below. Do not add intros, tables of old baselines,
 
 **Closing `Gap:` line (mandatory whenever any scope item or feed was missed, whether items qualify or not):**
 *Gap: [unchecked countries; missing local-language checks; named priority road corridors from SOURCES.md checked/unchecked; inaccessible critical or live X/NOTAM/traffic feeds or disconnected toolkits; secondary-only leads withheld from Confirmed; any credible single-source 24h major-road lead withheld under the trending-only gate with source URL and unverified status].*
+- Strict per-report format (23 December 2026): Research reports must follow the High-to-Medium per-report format defined in `TRAVELALERTS_RESEARCH.md` (strictly travel-affecting news, County, Travel advice, and inline Source on every report—never pooled under all reports).

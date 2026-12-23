@@ -93,3 +93,12 @@ Use an inverted-pyramid broadcast-news editorial format for targeted and broad r
 - Traveller-impact gate: Include only items with verified or reasonably anticipated consequences for traveller safety, movement, routes, borders, or consular services; distinguish routine law-enforcement arrests from active corridor/destination hazards.
 - Freshness & continuity: Apply the same 24-hour EAT material-delta rule for fresh alerts; mark standing/ongoing terrorism notices as CURRENT REFERENCE or MONITORING (never CONFIRMED 24h breaking news) unless a new operational escalation, curfew, closure, or advisory level change occurs within 24 hours.
 - Attribution & caution: Attribute suspects, groups, and operations strictly to named authorities; do not name unverified handles or imply blanket evacuations/closures without primary confirmation.
+## Strict Per-Report Output Structure (23 December 2026)
+- Travel-only & severity sort: Report strictly verified news with direct or reasonably anticipated travel impact, ordered Highest -> Medium priority. Exclude Low-impact, stale, or non-travel items from the main list.
+- Per-report metadata (no shared footers): Every report must state Priority, County (exact Kenyan county, or N/A - Outside Kenya / Multi-county if cross-border), What changed (with event & EAT check dates), Travel advice, and Source directly inside that report—never pooled under all reports.
+- Template:
+  - [HIGH | MEDIUM] <Headline>
+    - County: <County Name | Multi-county | N/A - Country>
+    - Update: <What changed, status, event date & EAT check date>
+    - Travel advice: <Actionable routing, timing, booking, or verification step>
+    - Source: <Direct source name & URL>

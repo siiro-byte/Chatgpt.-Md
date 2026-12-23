@@ -102,3 +102,12 @@ Use an inverted-pyramid broadcast-news editorial format for targeted and broad r
     - Update: <What changed, status, event date & EAT check date>
     - Travel advice: <Actionable routing, timing, booking, or verification step>
     - Source: <Direct source name & URL>
+## Strict Per-Report Output Structure (23 December 2026)
+- Travel-only & severity sort: Report strictly verified news with direct or reasonably anticipated travel impact, ordered Highest to Medium priority. Exclude Low-impact, stale, or non-travel items from the main report list.
+- Per-report metadata (no shared footers): Every report must state Priority, County (exact Kenyan county, Multi-county, or N/A - Country for non-Kenya items), What changed (with event and EAT check dates), Travel advice, and Source directly inside that report—never pooled under all reports.
+- Report template:
+  - [HIGH | MEDIUM] <Headline>
+    - County: <County Name | Multi-county | N/A - Country>
+    - Update: <What changed, status, event date & EAT check date>
+    - Travel advice: <Actionable routing, timing, booking, or verification step>
+    - Source: <Direct source name & URL>

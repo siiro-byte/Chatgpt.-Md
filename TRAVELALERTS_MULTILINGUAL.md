@@ -42,3 +42,20 @@ For every travel research session, independently search (1) travel news, includi
 When credible public reporting or an authoritative announcement establishes an event, incident, announcement or schedule cancellation, classify the established occurrence as CONFIRMED. Do not downgrade the occurrence to PARTLY CONFIRMED merely because operational consequences remain unknown. Distinguish a confirmed announcement of a future event from confirmation that the event has already occurred. Use CONFIRMED — Follow-up pending when the occurrence is established but operational details remain open, including flight-specific disruptions, route or border closures, casualty or attribution disputes, duration or extensions. Reserve PARTLY CONFIRMED for material uncertainty about the occurrence itself, and UNVERIFIED for insufficient credible evidence of occurrence. Keep rebooking, route-check and safety guidance proportionate to known facts; never imply unverified closures, cancellations or other effects. Public reporting must meet existing source credibility and corroboration requirements; social claims alone are leads. Existing freshness, novelty, traveller relevance, cost and publication safeguards remain unchanged.
 
 Alignment (30 November 2026): the primary research guide now consolidates the five-category scope and confidence rules. Approved private Bridge storage and coordination do not make Grok a research agent or a mandatory gate; Grok reviews X drafts only. Current explicit owner instructions govern Bridge usage. Optional supplementary tools remain optional; multilingual discovery is required for substantial research.
+
+
+## Mandatory multilingual legal and regulatory discovery
+
+For each country/jurisdiction in scope, search official legal and regulatory material in English and the relevant official/local language(s), not only news coverage. This includes gazettes and supplements, bills/acts, ministerial notices, immigration circulars, tax and fee schedules, tourism licensing notices, port/aviation/road rules, park/conservation rules, court decisions and enforcement notices. Use native-language terms for proposal/draft, bill, passed, assent, gazette, regulation, commencement/effective date, suspension, exemption, levy/tax, permit/licence, entry requirement and enforcement.
+
+Preserve the original title and wording of the instrument, issuer, jurisdiction, instrument number, dates, provision, official URL and language. Translate legal status and operative verbs carefully: do not conflate proposed with passed, passed with assented, assented with gazetted, gazetted with commenced, or commenced with implemented. Translate fees with their currency, unit, payer and exemptions intact. Check negation, exceptions, transitional provisions and territorial scope. Where translation or legal terminology is ambiguous, retain the original wording, label **TRANSLATION_UNVERIFIED**, and do not assert that the measure is binding.
+
+Search both Mainland and Zanzibar-specific legal sources for Tanzania when relevant; do not rely on a single national-language search to establish jurisdictional application. Social posts and unofficial translations are discovery leads only. Verify the underlying instrument with the issuing authority or official legal repository. Record failed language/source checks as **LANGUAGE_COVERAGE_INCOMPLETE** or **SOURCE_UNAVAILABLE**, and state the gap rather than treating silence as proof that no rule exists.
+
+Acceptance tests:
+- A search result calling a proposal an “Act” does not pass the enacted/commenced gate without the final instrument and legal-stage evidence.
+- A fee found on an authority page is captured with payer, unit, currency, exemptions and applicable jurisdiction.
+- A Zanzibar measure is not automatically applied to Mainland Tanzania or vice versa.
+- A translated summary that omits an exemption or commencement clause is rejected pending inspection of the original.
+- Local-language legal sources are searched or explicitly recorded as inaccessible; English-only discovery is not reported as multilingual coverage.
+

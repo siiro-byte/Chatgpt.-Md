@@ -35,18 +35,36 @@ Task-specific loads (only when applicable):
 5. **Hard-Hitting First Pass:** Scan urgent security, major incidents, aviation/rail/maritime/border disruptions, visa changes, and health emergencies across every country in scope.
 6. **Local-First & Multilingual:** Directly check domestic and native-language newsrooms listed in `siiro-byte/travel-alerts-ke/SOURCES.md` (not broad web queries alone), plus national ministries/agencies (aviation, immigration, met, roads, police, tourism) before international wires.
 7. **Road Corridor Check:** For every country in scope, explicitly search named priority corridors from `siiro-byte/travel-alerts-ke/SOURCES.md` (or discover via checklist) in English and local-language terms, plus highway/traffic-police notices per `siiro-byte/Chatgpt.-Md/TRAVELALERTS_RESEARCH.md`. Never silently drop a credible single-source 24h major-road blockage — keep it out of Tier A/B/C and list it in `Gap:`.
-8. **Official & Legislative Check:** Capture new directives, effective dates, or regulatory changes not already reported in Tier A/B/C.
-9. **Verify Primary Sources & Tier:**
+8. **Accommodation & Tourism Destination Check:** For every country in scope, independently check hotels, resorts, lodges, parks, reserves, conservancies, attractions, beaches/islands, tour operators, guides and bookable excursions. Investigate verified closures/reopenings, evacuations, safety incidents, access restrictions, visitor caps, booking/cancellation restrictions, suspended tours, service interruptions and material fee/permit changes. Check responsible property/operator and destination/park/tourism authority sources, then credible local-language and specialist reporting. Apply the detailed mandatory procedure below; disclose unchecked or inaccessible categories. Routine promotions and generic destination marketing are not alerts.
+9. **Official & Legislative Check:** Capture new directives, effective dates, or regulatory changes not already reported in Tier A/B/C.
+10. **Verify Primary Sources & Tier:**
    - **Primary-source requirement:** Do **not** mark Tier A/B incidents `Confirmed` from secondary PDFs, roundups, or aggregators alone. Verify against the primary authority (e.g., UKMTO, national CAAs, state news agencies, port/airport operators, airline notices, or official ministry statements). If only a secondary roundup is available, withhold from Tier A/B `Confirmed` and list under `Gap:` as unverified/lead. Once confirmed to have happened by a primary/verified authority, mark `Confirmed` without demanding redundant checks or adding "Follow-up pending".
    - Assign tier:
      - **Tier A (Breaking):** Active/imminent (within ~72h) disruption affecting a named group/route/airport with clear action.
      - **Tier B (Fresh Update):** Other verified material change within 24h EAT.
      - **Tier C (Upcoming/Official):** Confirmed future effective-date change only (do **not** dump old standing rules).
 
+## Mandatory accommodation, tourism destinations and tour operations
+
+For every country in scope during broad, regional, targeted and scheduled travel research, independently investigate visitor accommodation and tourism destinations alongside transport, borders and aviation. This is a required discovery stream, not an optional extra or a quota.
+
+Check:
+- **Accommodation:** hotels, resorts, lodges, guesthouses and other visitor stays.
+- **Destinations and attractions:** national parks, reserves, conservancies, beaches, islands, heritage sites, museums and major visitor attractions.
+- **Tour operations:** safari companies, tour operators, guides, excursion providers, boat trips and other bookable visitor activities.
+- **Visitor access and infrastructure:** destination roads and gates, park entry, ferries/boats where relevant, utilities and essential services whose interruption materially affects stays or visits.
+
+Look for verified closures or reopenings, evacuations, safety/security incidents, access restrictions, visitor caps, booking or cancellation restrictions, suspended/cancelled tours, service interruptions, material fee/permit changes and other developments that change traveller plans, costs, safety or experience. Check both adverse and positive operational changes.
+
+Use the responsible hotel/operator, destination-management body, park/wildlife authority, tourism regulator or ministry as the primary source for operational and regulatory claims; corroborate consequential claims with credible independent reporting where appropriate. Check local-language sources under the multilingual guide. Record which accommodation and destination source categories were actually checked in each country; disclose inaccessible or unchecked areas as research gaps. Do not infer that a property or attraction is open merely because no closure notice was found.
+
+Do not treat routine hotel promotions, destination marketing, ordinary price listings or generic tourism features as alerts. Include them only when there is a verified, material traveller decision or service change. Apply the existing 24-hour material-change rule, history/duplicate check, confidence labels, source standards and zero-paid-tool rule. For parks, conservancies, lodges and tour operators, also apply the bidirectional news–regulation cross-impact check in TRAVELALERTS_RESEARCH.md.
+
 ## 4. Silent Pre-Output Gate (Strip Anything That Fails)
 - [ ] Were Section 1 governing files (including `siiro-byte/travel-alerts-ke/SOURCES.md`) loaded and at least one live 24h search completed? *(If NO → output `BLOCKED` line only.)*
 - [ ] Event or material delta strictly within the stated 24h EAT window, verified from **article-body / official-notice timestamp** (not merely a CMS `updated` timestamp or multi-day spillover such as prior-day events)? *(If NO → delete and log internally as stale.)*
 - [ ] Primary authority verified for every `Confirmed` Tier A/B item (not a secondary PDF/roundup alone)? *(If NO → downgrade to `Gap:` as unverified lead.)*
+- [ ] For every country in scope, were accommodation, tourism destinations/attractions and tour operations independently checked, with unchecked or inaccessible categories disclosed in `Gap:`? *(If NO → label the tourism/hospitality coverage incomplete.)*
 - [ ] Direct, practical impact on travellers? *(If NO → delete.)*
 - [ ] Strictly one country/airport/corridor per block, with **no duplication** between Tier A/B/C and `Official & Legislative Updates`? *(If NO → split or deduplicate.)*
 - [ ] Direct source link attached? *(If NO → delete.)*

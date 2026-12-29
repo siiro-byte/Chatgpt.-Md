@@ -75,6 +75,72 @@ Research uses three complementary layers so coverage remains broad and can evolv
 
 Do not treat any layer as a quota. Report only verified material changes or clear traveller value. Unchanged items require no public output.
 
+
+
+## Mandatory regulatory research stream — legal status, baseline and implementation
+
+Regulatory monitoring is a distinct required research stream in every substantial broad, regional, targeted and scheduled run. It applies to each country and jurisdiction in scope, not only immigration and not only when a headline announces a new visa rule. Targeted work should cover the regulatory domains materially connected to the requested destination, route or activity. This requirement is a discovery duty, not a quota: report no qualifying change when none is found, and disclose what was not checked.
+
+### Two separate outputs: fresh change vs. current baseline
+
+1. **Fresh regulatory developments:** new proposals, bills, legislative passage, assent, gazettement, commencement, amendments, regulations, ministerial/directive notices, court decisions or orders, suspensions, enforcement actions, implementation changes and officially confirmed future effective-date changes that materially affect travel. Apply the existing 24-hour EAT material-delta gate to fresh news. A future-dated measure can be Tier C only when its status and effective date are confirmed by the competent authority and it has not already been reported; do not repackage an old announcement as new.
+2. **Regulatory baseline and status monitoring:** existing operative rules, fees, taxes, eligibility, exemptions, permits, passenger rights and obligations. Maintain this as dated reference context and use it for explicit baseline/status requests or to explain a fresh change. Do not place unchanged rules in the fresh-news briefing or imply a baseline audit is exhaustive when it is not.
+
+### Legal-status verification gate — mandatory for every regulatory claim
+
+Establish and record each stage separately; do not collapse them into the word “law”:
+- **Proposal / policy intention:** consultation, announcement, draft policy or non-binding proposal.
+- **Bill introduced / published:** draft legislation; identify the legislature and bill number/version.
+- **Passed:** passed by the relevant legislature; verify the final passed text and date.
+- **Assented / enacted:** assent or other constitutionally required enactment step verified.
+- **Gazetted / officially published:** official publication number, supplement, date and exact text located. Where gazettement is a legal prerequisite, verify it rather than relying on a press statement.
+- **Commenced / effective:** commencement clause, appointed day, commencement notice or effective date established; check transitional provisions.
+- **Implemented / enforced:** competent authority guidance, operational procedure, fee collection, border/carrier practice, inspections or enforcement evidence corroborates implementation. Do not infer implementation solely from commencement.
+- **Challenged / stayed / suspended / amended / repealed:** check court orders, injunctions, official suspensions, amendments and later instruments before describing current status.
+
+A bill supplement, draft, parliamentary question, press release, government social post or secondary report is not by itself proof that a measure has been assented to, gazetted, commenced or implemented. If sources conflict, show the conflicting stages and label status **Conflicting** or **Partly confirmed**; do not resolve legal uncertainty by guesswork. Verify the exact text and version, not only a summary or title.
+
+For each item, capture: jurisdiction; responsible issuer; instrument title/type/number; provision or schedule; bill/version where relevant; passage/assent/gazette dates and references; commencement/effective date; transitional provisions; implementing regulations or notices; court challenge/status; implementation/enforcement evidence; affected traveller categories/nationalities; exemptions; fees/currency/unit; carrier/operator implications; current status; event, publication and EAT check dates; direct primary-source links. State what remains unknown.
+
+### Jurisdiction and nationality controls
+
+- Identify whether the rule is national, federal, state/provincial, county, municipal, autonomous-territory or destination-specific. Record the territorial reach and responsible authority.
+- Never assume rules for Mainland Tanzania apply in Zanzibar, or vice versa. Check Union-level matters separately from Mainland and Zanzibar institutions and instruments; name the jurisdiction explicitly in every item.
+- Analyse nationality, residence/visa status, point of entry, route, transit, age, passport type, purpose of visit and carrier-specific conditions where relevant. Do not turn a rule for one nationality or one entry point into a blanket rule for all foreign visitors.
+- Check exemptions, diplomatic/official status, children, transit passengers, returning residents, reciprocal arrangements and transitional/grandfathering provisions where relevant.
+- Separate statutory obligations from airline document checks, advisory guidance, local practice and discretionary enforcement. Explain conflicts without claiming one source legally overrides another unless the hierarchy is established.
+
+### Required regulatory domains
+
+Independently consider, where applicable:
+- Immigration, visas, e-visas, permits, passport validity, entry/exit cards, visa-on-arrival, transit, overstay, border procedures and nationality-specific restrictions.
+- Mandatory travel/medical insurance, health declarations, vaccination and public-health entry requirements.
+- Tourism and tour-operator licensing, guides, excursions, boat trips, safari/conservancy operations, visitor registration and restrictions on foreign operators.
+- Accommodation taxes, hotel/bed levies, infrastructure or tourism levies, local taxes, online-rental rules and visitor charges.
+- Airport departure/service/security charges, passenger taxes, seaport/ferry charges, port levies and ticket inclusions.
+- Aviation, airline/passenger rights, baggage/compensation rules, airspace/airport restrictions and operator licensing.
+- Maritime, ferry, boat, diving/snorkelling and water-safety requirements.
+- Road/vehicle rules, driving permits, insurance, cross-border vehicle entry, tolls, road-use restrictions and public-transport rules.
+- National parks, wildlife, conservation areas, marine parks, entry permits, conservation fees, visitor caps and protected-area restrictions.
+- Consumer protection, booking/refund/cancellation rights, pricing disclosure, safety and security restrictions, and other rules with a demonstrable traveller effect.
+
+### Primary-source discovery and implementation check
+
+Directly inspect, as relevant, official gazettes and legal repositories; national and subnational parliaments/assemblies; attorney-general/justice ministries; immigration and foreign-affairs authorities; tourism ministries and regulators; revenue/tax authorities; civil aviation and maritime/port regulators; road/transport authorities; park/wildlife/conservation authorities; insurance and health regulators; and courts. For cross-border or regional measures, inspect the issuing regional body and the domestic implementing authority in each affected jurisdiction. Use TRAVELALERTS_MULTILINGUAL.md to search local-language legislation and notices.
+
+For operational implementation, compare the instrument with current authority instructions, application portals, airline/ferry/operator notices, fee schedules, border/airport practice and credible reporting or industry feedback. Where implementation cannot be confirmed, say so explicitly. Social posts, forums and Reddit may identify enforcement leads but are not proof. For disputed or consequential rules, seek competent legal/official confirmation; do not give individual legal advice.
+
+### Regulatory baseline record and change log
+
+Where approved storage and an accessible source exist, maintain a structured country/jurisdiction baseline with: topic; traveller group/nationality; rule/fee/permit; amount and unit/currency; exemptions; issuing authority; instrument and provision; legal stage; gazette/publication reference; effective/expiry date; last verified date; implementation evidence; source URL; confidence; and unresolved questions. Keep the baseline separate from the fresh-alert log. Update it only when the source is rechecked and the change is verified; preserve previous values and dates so changes can be compared. Do not claim a persistent database exists unless it has actually been created and verified.
+
+### Regulatory editorial and pre-output gate
+
+A fresh item must show the exact change, jurisdiction, legal status, effective date, affected traveller group, practical consequence and primary source. Label proposals as proposals; label enacted but uncommenced provisions as not yet in force; distinguish commenced rules from proven enforcement. Do not publish a fee without its unit, currency, payer and applicable exemptions. Do not call a rule “mandatory” without a binding instrument or competent official instruction establishing that status. Keep the 24-hour gate and duplicate check; a standing rule belongs in baseline context, not fresh news.
+
+Before completing a report, verify internally: (a) regulatory stream checked for every jurisdiction in scope; (b) relevant gazette/parliament/legal repository checked or access gap recorded; (c) legal stage and commencement verified or explicitly unresolved; (d) nationality and exemptions checked; (e) implementation/enforcement status checked or gap stated; (f) Zanzibar/Mainland or other territorial distinction respected; (g) fresh items separated from unchanged baseline; (h) source links and EAT dates included; (i) no paid API or unverified continuous-monitoring claim. If any critical status gate fails, downgrade/withhold the binding-law claim and disclose the gap.
+
+
 ## Mandatory extra — Official, industry and legislative updates (29 November 2026)
 
 In every Travel Alerts.ke research session, including targeted searches and scheduled briefings, retain the existing Africa-first research priorities and add a distinct mandatory extra section titled “Official, industry and legislative updates”. Independently discover developments at original sources even when mainstream news has not covered them. For broad Africa research, cover East, West, North, Southern and Central Africa before global developments materially affecting travellers; for targeted research, apply the extra section to the requested geography/topic.

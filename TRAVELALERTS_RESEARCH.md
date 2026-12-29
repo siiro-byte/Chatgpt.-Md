@@ -19,7 +19,7 @@ On every travel-news research session, including scheduled briefings and targete
 
 ## Mandatory accommodation, tourism destinations and tour operations
 
-For every country in scope in substantial broad, regional, targeted and scheduled research, independently investigate visitor accommodation and tourism destinations as a required sector alongside transport, aviation and border checks. This is a discovery requirement, not a quota. Targeted research must cover the relevant accommodation/destination categories within its geography and subject.
+For every country in scope in substantial broad, regional, targeted and scheduled research, include a proportionate discovery scan of visitor accommodation and tourism destinations alongside transport, aviation and border checks. This is a required discovery lane, not a publication quota or an exhaustive property-by-property audit. Targeted research should focus on accommodation/destination categories relevant to its geography and subject.
 
 **Required coverage**
 - **Hotels and accommodation:** hotels, resorts, lodges, guesthouses and other visitor stays. Check confirmed closures/reopenings, evacuations, safety incidents, service interruptions (including material power/water failures), booking restrictions, cancellations, relocation notices, access problems and material changes to visitor charges or services.
@@ -28,12 +28,12 @@ For every country in scope in substantial broad, regional, targeted and schedule
 - **Visitor infrastructure:** check ferries/boats, destination access, utilities and essential services when an interruption materially affects a named accommodation area, attraction or booked activity.
 
 **Source and verification procedure**
-1. Identify the responsible property/operator and destination authority (tourism ministry/board, destination management organisation, park/wildlife authority, conservancy body or regulator) for each lead. Check original operator/authority notices directly where accessible.
+1. For a potentially material lead, identify the responsible property/operator and destination authority (tourism ministry/board, destination management organisation, park/wildlife authority, conservancy body or regulator). Check the original operator/authority notice directly where accessible; do not inspect every property or operator without a relevant lead.
 2. Search credible domestic and specialist tourism/hospitality media, relevant industry associations and local-language sources for independent corroboration and implementation context. Social posts and review sites are leads, not proof.
 3. Verify the exact property/destination/activity, location, event date, notice/publication date and EAT check time, current operating/access status, affected bookings or visitor groups, and what is confirmed versus unresolved. Confirm claimed closures, evacuations, cancellations, reopening dates, fees and restrictions with the competent operator or authority wherever possible.
 4. For parks, conservancies, lodges, safari businesses and tour operators, apply the bidirectional news–regulation check below: inspect governing laws, gazettes, licences and park rules, and search for implementation, enforcement, disputes and operational consequences.
 5. Apply the existing 24-hour material-change and prior-coverage checks. Older but still-operative conditions belong only in a clearly labelled current reference when the user asks for a baseline or when essential context is needed; do not repackage them as fresh alerts.
-6. Record accommodation and destination categories checked, named properties/attractions where relevant, source categories, check time and access gaps. “No qualifying development found” is valid only for categories actually checked; inaccessible or unchecked sources must be disclosed as incomplete.
+6. Record the material accommodation/destination categories and sources actually checked, check time and any access gap that limits the conclusion. “No qualifying development found” applies only to categories actually checked; do not imply comprehensive property or destination coverage.
 
 **Editorial gate**
 Include a development only when it changes or is reasonably likely to change traveller safety, access, bookings, costs, services or the visitor experience. Report verified positive operational changes where useful. Exclude routine promotions, generic destination marketing, ordinary hotel listings and unsupported complaints. Do not infer that a property or attraction is operating normally from silence or an empty search. Separate confirmed operational facts from anticipated effects, and give travellers a practical booking, access or verification action. No forced item count, paid APIs or automatic publication.

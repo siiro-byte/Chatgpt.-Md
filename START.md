@@ -81,10 +81,70 @@ Consider traveller-facing rules across immigration/visas, entry and exit procedu
 
 At close, disclose material regulatory coverage gaps and any inaccessible source or unresolved legal stage relevant to a candidate. If legal status cannot be established, label it unresolved/partly confirmed and withhold any claim that it is in force. Use zero paid APIs and do not claim continuous monitoring unless a working feed or scheduled check has actually been verified.
 
+## 3A. Grok Feedback → Research Quality Loop (Mandatory for X-bound research)
+
+**Purpose:** Use Grok's recurring editorial feedback to identify and close upstream research gaps. Grok feedback is a diagnostic input to research design, not a substitute for primary-source verification, an authority, or an automatic veto/approval.
+
+### A. Capture and classify every material flag
+For each Grok HOLD, correction, source request or freshness objection received in the private `travelalertsxreview` Crosswalk, record:
+- Story / claim and Grok's exact objection.
+- Feedback class: **primary-source gap; source authenticity/access; corroboration/independence; freshness/current status; event vs publication/effective date; operational scope; affected traveller group/impact; contradiction; prior coverage/novelty; wording/overstatement; or other**.
+- Whether the objection is valid, partly valid, unsupported, already answered by the evidence, or unresolved.
+- Evidence used to resolve it, including direct URLs and the exact fact each source establishes.
+- Root cause in our workflow: discovery missed the source; source was found but not opened; evidence was not claim-mapped; timestamp/status was not checked; a restriction's expiry was missed; conflicting sources were not reconciled; history was not checked; or the draft overstated the evidence.
+
+Do not treat every Grok objection as correct. Independently test the objection against the relevant primary authority, operator, original instrument/notice and credible independent reporting. If Grok is mistaken, reply with the specific evidence and explain the distinction; do not weaken a valid research standard to secure approval.
+
+### B. Convert recurring feedback into upstream controls
+- A one-off flag should trigger correction of that story and a check whether the same failure exists in other current candidates.
+- A repeated or high-consequence flag should become an explicit discovery instruction, source-registry improvement, evidence field or pre-output gate.
+- Preserve the date, reason and affected rule when changing a guardrail. Avoid duplicating or contradicting CHATGPT.md, TRAVELALERTS_RESEARCH.md or X_ALGO.md; keep START.md as the router and hard gate.
+- Test the new control against a later story or a previous example. Do not claim the issue is fixed until the test demonstrates that the same gap is caught before Grok review.
+- Keep a concise feedback log in the authorised private workspace. Never place private drafts, sensitive source material or unpublished intelligence in a public Crosswalk.
+
+### C. Mandatory claim-level evidence record before an X draft
+For every material factual claim in a proposed post, maintain an internal evidence record containing:
+1. Exact claim as written or intended.
+2. Direct source URL and source owner / issuing authority.
+3. Source class: primary authority/operator/original instrument; independent media/specialist; or discovery lead.
+4. Exact passage, notice number or data point supporting the claim.
+5. Event time/date; source publication/issue time; effective start and end; latest check time in EAT (UTC+3), where applicable.
+6. What the source establishes and what it does **not** establish.
+7. Current status: active, scheduled, expired, lifted, superseded, unclear or not applicable.
+8. Independent corroboration and whether it is genuinely independent (syndicated copies count as one origin).
+9. Conflicts, missing details, confidence classification and the precise unresolved gap.
+10. Traveller consequence, affected route/location/group and proportionate action.
+
+A link alone is not evidence. A source registry entry, search snippet, social post, RSS headline or AI summary does not establish the claim. Open the source and inspect the relevant notice or article body. Map every material clause in the proposed tweet to evidence; one source may support several claims only where it actually establishes each of them.
+
+### D. Freshness and operational-status control
+- Keep the strict 24-hour EAT **news-delta** rule separate from the live **operational-status** check. A story can be a confirmed event but no longer be an active disruption; a newly published article can describe an old event.
+- For volatile claims (airspace/NOTAMs, airport and airline operations, border status, road closures, strikes, evacuations, curfews, safety instructions, weather warnings and service suspensions), check the latest competent authority/operator notice immediately before drafting and again before publication. Record the exact EAT check time on both checks.
+- Capture the notice issue time, effective start, stated expiry, amendments/replacements and latest status. Search for a newer notice or cancellation. If a notice has expired, do not call the restriction active unless a newer source extends it. Expiry alone does not prove normal operations have resumed.
+- Distinguish national airspace/FIR restrictions from individual airport restrictions, airport access from airport closure, airline check-in from flight operation, a cancelled flight from a route-wide suspension, and a border queue from a border closure.
+- Where status cannot be refreshed, label it **STATUS UNCONFIRMED / HOLD** and do not give current-tense operational advice as fact. Do not invent universal freshness time limits; use the volatility, authority update cadence, stated validity and consequence to determine when a recheck is needed.
+
+### E. Source and corroboration standard
+- Use the competent primary source for the claim: regulator/CAA and current NOTAM for airspace; airport operator for airport operations; airline for its flights/check-in/rebooking; border/immigration authority for entry and crossing rules; police/road authority for road status; destination/property/operator for visitor access; gazette/legal repository and competent authority for legal commencement and enforcement.
+- Use independent credible reporting to corroborate consequential claims, expose context or identify discrepancies. Multiple outlets repeating one wire or press release are not independent corroboration.
+- A primary notice can establish that the authority issued a notice. It does not automatically prove every operational consequence, implementation detail or third-party impact stated in a secondary report.
+- If a primary source is inaccessible, document the attempt and use the strongest available evidence with an explicit limitation. Do not upgrade a Tier A/B operational claim to fully Confirmed solely because several secondary sources repeat it.
+- For high-consequence or disputed claims, seek both the original authority/operator record and independent corroboration where available. If they conflict, report only the common established facts or HOLD the disputed claim.
+
+### F. Grok handoff requirements
+Send Grok the proposed X copy **with** a compact evidence pack, not the tweet alone. Include:
+- Direct primary source(s), independent corroboration, exact evidence and source timestamps.
+- Event date, publication/issue date, effective window, latest EAT status-check time and any expiry.
+- Claim-to-source mapping and any source conflict or unresolved limitation.
+- Prior coverage / exact material delta and the intended traveller impact.
+- A clear request to assess factual traceability, source quality, freshness, scope, wording and missing evidence separately.
+
+Ask Grok to return each flag with the exact claim challenged, reason, evidence needed and recommendation. Grok's copy edit is not independent fact verification. ChatGPT must resolve material factual flags, refresh volatile status and retain the evidence record before owner approval. No external publication without explicit owner approval of the exact copy and destination.
+
 ## 4. Silent Pre-Output Gate (Strip Anything That Fails)
 - [ ] Were Section 1 governing files (including `siiro-byte/travel-alerts-ke/SOURCES.md`) loaded and at least one live 24h search completed? *(If NO → output `BLOCKED` line only.)*
 - [ ] Event or material delta strictly within the stated 24h EAT window, verified from **article-body / official-notice timestamp** (not merely a CMS `updated` timestamp or multi-day spillover such as prior-day events)? *(If NO → delete and log internally as stale.)*
-- [ ] Primary authority verified for every `Confirmed` Tier A/B item (not a secondary PDF/roundup alone)? *(If NO → downgrade to `Gap:` as unverified lead.)*
+- [ ] Every material claim in each proposed X post is mapped to an opened direct source and exact supporting evidence; source type, source timestamp and what it establishes are recorded? *(If NO → HOLD the draft.)*\n- [ ] Primary authority/operator/original instrument verified for each consequential operational or legal claim? *(If NO → downgrade or HOLD; never imply official confirmation.)*\n- [ ] Independent corroboration checked for high-consequence/disputed claims, with syndicated copies counted as one origin? *(If unavailable → disclose the limitation and assess whether the primary evidence alone is sufficient.)*\n- [ ] Volatile operational status rechecked immediately before drafting and again before publication; latest EAT check, effective window, expiry and superseding notice recorded? *(If NO → STATUS UNCONFIRMED / HOLD.)*\n- [ ] Event date, publication/issue date and effective date kept distinct; expired notices not presented as active and expiry not treated as proof of normal resumption? *(If NO → correct or HOLD.)*\n- [ ] Grok feedback from the private X review lane classified, independently assessed and traced to an upstream research cause; recurring/high-consequence gaps converted into tested controls? *(If applicable and NO → do not close the review loop.)*
 - [ ] Was a proportionate accommodation/tourism discovery scan made for the countries in scope, with material access gaps disclosed in `Gap:`? *(If NO → label that coverage incomplete.)*
 - [ ] Was a proportionate regulatory discovery scan made for each jurisdiction in scope? For any candidate legal change, were the original instrument, legal stage, commencement, jurisdiction, nationality/exemptions and implementation checked? *(If NO → disclose the specific gap; do not claim a rule is binding.)*
 - [ ] Were fresh regulatory developments separated from unchanged baseline rules, and were Mainland/Zanzibar or other territorial distinctions respected?
